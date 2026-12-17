@@ -285,7 +285,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 					<key>only-send-latest</key>
-					<boolean>true</boolean>
+					<boolean>true</boolean>					
 				</map>
 
 				<key>SimulatorLoad</key>
@@ -351,7 +351,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
+				
 				<key>ChatterBoxSessionUpdate</key>
 				<map>
 					<key>flavor</key>
@@ -359,7 +359,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
+				
 				<key>ChatterBoxInvitation</key>
 				<map>
 					<key>flavor</key>
@@ -385,24 +385,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
-				<!-- Server to client -->
-				<key>OpenRegionInfo</key>
-				<map>
-					<key>flavor</key>
-					<string>llsd</string>
-					<key>trusted-sender</key>
-					<boolean>true</boolean>
-				</map>
-
-				<key>WindLightRefresh</key>
-					<map>
-					<key>flavor</key>
-					<string>llsd</string>
-					<key>trusted-sender</key>
-					<boolean>true</boolean>
-				</map>
-
+                
 				<key>ParcelVoiceInfo</key>
 				<map>
 					<key>flavor</key>
@@ -410,7 +393,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
+				
 				<key>ParcelNavigateMedia</key>
 				<map>
 					<key>flavor</key>
@@ -514,7 +497,7 @@
 					<key>trusted-sender</key>
 					<boolean>false</boolean>
 				</map>
-
+				
 				<key>ProvisionVoiceAccountRequest</key>
 				<map>
 					<key>flavor</key>
@@ -523,6 +506,13 @@
 					<boolean>false</boolean>
 				</map>
 
+				<key>VoiceSignalingRequest</key>
+				<map>
+					<key>flavor</key>
+					<string>llsd</string>
+					<key>trusted-sender</key>
+					<boolean>false</boolean>
+				</map>
 				<!-- Server to client -->
 				<key>RequiredVoiceVersion</key>
 				<map>
@@ -531,7 +521,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
+				
 				<key>EnableSimulator</key>
 				<map>
 					<key>flavor</key>
@@ -539,7 +529,7 @@
 					<key>trusted-sender</key>
 					<boolean>true</boolean>
 				</map>
-
+				
 				<key>TeleportFinish</key>
 				<map>
 					<key>flavor</key>
@@ -588,7 +578,7 @@
 					<key>trusted-sender</key>
 					<boolean>false</boolean>
 				</map>
-
+				
 				<key>LandStatReply</key>
 				<map>
 					<key>flavor</key>
@@ -612,7 +602,7 @@
 					<key>trusted-sender</key>
 					<boolean>false</boolean>
 				</map>
-
+				
 				<key>GroupProposalBallot</key>
 				<map>
 					<key>flavor</key>
@@ -706,39 +696,42 @@
 			<key>ProvisionVoiceAccountRequest</key>
 			<boolean>false</boolean>
 
+			<key>VoiceSignalingRequest</key>
+			<boolean>false</boolean>
+			
 			<key>RemoteParcelRequest</key>
 			<boolean>false</boolean>
 
 			<key>SearchStatTracking</key>
 			<boolean>false</boolean>
-
+			
 			<key>ParcelPropertiesUpdate</key>
 			<boolean>false</boolean>
-
+			
 			<key>EstateChangeInfo</key>
 			<boolean>true</boolean>
-
+		
 			<key>FetchInventoryDescendents2</key>
 			<boolean>false</boolean>
-
+		
 			<key>FetchInventory2</key>
 			<boolean>false</boolean>
-
+		
 			<key>FetchLibDescendents2</key>
 			<boolean>false</boolean>
-
+		
 			<key>FetchLib2</key>
 			<boolean>false</boolean>
 
 			<key>UploadBakedTexture</key>
 			<boolean>true</boolean>
-
+			
 			<key>ObjectMedia</key>
             		<boolean>false</boolean>
-
+                  
             		<key>ObjectMediaNavigate</key>
             		<boolean>false</boolean>
-
+                  
       </map>
 
 		<key>messageBans</key>
