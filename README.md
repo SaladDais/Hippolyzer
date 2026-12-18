@@ -84,6 +84,10 @@ SOCKS 5 works correctly on these platforms, so you can just configure it through
   the `no_proxy` env var appropriately. For ex. `no_proxy="asset-cdn.glb.agni.lindenlab.com" ./firestorm`.
 * Log in!
 
+On Python 3.15, older Hippolyzer GUI versions may fail with
+`_QEventLoop._add_reader() got an unexpected keyword argument 'context'`.
+Update Hippolyzer and restart the GUI to use its qasync compatibility adapter.
+
 Or, if you're on Linux, you can instead use [LinHippoAutoProxy](https://github.com/SaladDais/LinHippoAutoProxy)
 to launch your viewer, which will configure everything for you. Note that connections from the in-viewer browser will
 likely _not_ be run through Hippolyzer when using LinHippoAutoProxy.

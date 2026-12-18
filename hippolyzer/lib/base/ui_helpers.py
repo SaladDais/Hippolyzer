@@ -1,5 +1,23 @@
+from contextvars import Context
+from functools import partial
+
 from PySide6.QtCore import QMetaObject
 from PySide6.QtUiTools import QUiLoader
+from qasync import QEventLoop
+
+
+class GUIEventLoop(QEventLoop):
+    """Adapt qasync's socket callbacks to Python 3.15's context keyword."""
+
+    def _add_reader(self, fd, callback, *args, context: Context | None = None):
+        if context is not None:
+            callback = partial(context.run, callback)
+        return super()._add_reader(fd, callback, *args)
+
+    def _add_writer(self, fd, callback, *args, context: Context | None = None):
+        if context is not None:
+            callback = partial(context.run, callback)
+        return super()._add_writer(fd, callback, *args)
 
 
 class UiLoader(QUiLoader):

@@ -17,7 +17,7 @@ import urllib.parse
 from typing import *
 
 import multidict
-from qasync import QEventLoop, asyncSlot
+from qasync import asyncSlot
 from PySide6 import QtCore, QtWidgets, QtGui
 
 from hippolyzer.apps.model import MessageLogModel, MessageLogHeader, RegionListModel
@@ -37,7 +37,7 @@ from hippolyzer.lib.base.message.message_formatting import (
 from hippolyzer.lib.base.message.msgtypes import MsgType
 from hippolyzer.lib.base.message.template_dict import DEFAULT_TEMPLATE_DICT
 from hippolyzer.lib.base.settings import SettingDescriptor
-from hippolyzer.lib.base.ui_helpers import loadUi
+from hippolyzer.lib.base.ui_helpers import GUIEventLoop, loadUi
 import hippolyzer.lib.base.serialization as se
 from hippolyzer.lib.base.network.transport import Direction, SocketUDPTransport
 from hippolyzer.lib.client.state import BaseClientSessionManager
@@ -930,7 +930,7 @@ def gui_main():
     multiprocessing.set_start_method('spawn')
     QtCore.QCoreApplication.setAttribute(QtCore.Qt.AA_ShareOpenGLContexts)
     app = QtWidgets.QApplication(sys.argv)
-    loop = QEventLoop(app)
+    loop = GUIEventLoop(app)
     asyncio.set_event_loop(loop)
     settings = GUIProxySettings(QtCore.QSettings("SaladDais", "hippolyzer"))
     session_manager = GUISessionManager(settings)
