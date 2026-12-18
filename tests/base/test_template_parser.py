@@ -136,10 +136,10 @@ class TestTemplates(unittest.TestCase):
         assert block.get_variable('PingID') is not None, "Get variable failed"
 
     def test_counts(self):
-        low_re = r".*?Low\s*?(\d+).*"
-        med_re = r".*?Medium\s*?(\d+).*"
-        high_re = r".*?High\s*?(\d+).*"
-        fixed_re = r".*?Fixed\s*?(0(X|x)\w+).*"
+        low_re = r"\s*\S+\sLow\s(\d+)\s\S+\s\S+"
+        med_re = r"\s*\S+\sMedium\s(\d+)\s\S+\s\S+"
+        high_re = r"\s*\S+\sHigh\s(\d+)\s\S+\s\S+"
+        fixed_re = r"\s*\S+\sFixed\s(0(X|x)\w+)\s\S+\s\S+"
         self.template_file.seek(0)
         lines = self.template_file
         low_count = 0

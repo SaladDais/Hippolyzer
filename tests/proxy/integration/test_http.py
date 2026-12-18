@@ -158,7 +158,8 @@ class TestMITMProxy(BaseProxyTest):
             daemon=True,
         )
         self.http_proc.start()
-        self.session_manager.flow_context.mitmproxy_ready.wait(1.0)
+        # Spawning the proxy process on Windows can take a couple of seconds
+        self.session_manager.flow_context.mitmproxy_ready.wait(15.0)
 
         self.http_event_manager = MITMProxyEventManager(
             self.session_manager,
